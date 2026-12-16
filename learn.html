@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Learning Hub &amp; Formula Vault | A PLUS MATHS CLASS</title>
+  <meta name="description" content="Study Mathematics interactively with live linear graph plotters (y = mx + c), angle & compass geometry explorer, interest calculators, worked examples, and printable Formula Vault." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-announcement">
+    <div class="container top-announcement-inner">
+      <div class="top-announcement-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="ann.text">2027 වසරේ 6 වසර නව මොඩියුල ගණිත පන්තිය සහ 6–11 ශ්‍රේණි සඳහා නවක සිසුන් දැන් බඳවා ගැනේ!</span>
+      </div>
+      <div class="top-announcement-links">
+        <a href="tel:+94770415888">Call: 0770 415 888</a>
+        <a href="https://youtube.com/@aplusmaths9176" target="_blank" rel="noopener noreferrer">YouTube @aplusmaths9176</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="A Plus Maths Class Home">
+        <div class="brand-mark">A+</div>
+        <div class="brand-text">
+          <span class="brand-title">A PLUS MATHS CLASS</span>
+          <span class="brand-sub">KUMARA BALASOORIYA</span>
+        </div>
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">මුල් පිටුව</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">ගුරුවරයා</a>
+        <a href="syllabus.html" class="nav-link" data-i18n="nav.syllabus">විෂය නිර්දේශ</a>
+        <a href="learn.html" class="nav-link" data-i18n="nav.learn">ඉගෙනුම</a>
+        <a href="activities.html" class="nav-link" data-i18n="nav.activities">ක්‍රියාකාරකම්</a>
+        <a href="media.html" class="nav-link" data-i18n="nav.media">පෝස්ටර්/වීඩියෝ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="si">සිං</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="contact.html" class="btn btn-gold btn-sm header-cta-desktop" data-i18n="cta.join">පන්තියට බැඳෙන්න</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">මුල් පිටුව</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">ගුරුවරයා ගැන</a>
+        <a href="syllabus.html" class="nav-link" data-i18n="nav.syllabus">විෂය නිර්දේශ</a>
+        <a href="learn.html" class="nav-link" data-i18n="nav.learn">ඉගෙනුම් මධ්‍යස්ථානය</a>
+        <a href="activities.html" class="nav-link" data-i18n="nav.activities">ක්‍රියාකාරකම් හා ප්‍රශ්න</a>
+        <a href="media.html" class="nav-link" data-i18n="nav.media">පෝස්ටර් හා වීඩියෝ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="blueprint-bg page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Interactive Learning Hub</span></div>
+        <h1 data-si="ගණිත ඉගෙනුම් මධ්‍යස්ථානය (Interactive Learn Hub)" data-en="Interactive Mathematics Learning Hub">ගණිත ඉගෙනුම් මධ්‍යස්ථානය (Interactive Learn Hub)</h1>
+        <p data-si="ප්‍රස්ථාර, කෝණ, වාණිජ ගණිතය, පියවරෙන් පියවර උදාහරණ සහ සූත්‍ර පොත (Formula Vault) සමඟ ගණිතය ප්‍රායෝගිකව ඉගෙන ගන්න." data-en="Explore live visual graph plotters, compass angle simulators, step-by-step worked examples across all tracks, and the searchable Formula Vault.">
+          ප්‍රස්ථාර, කෝණ, වාණිජ ගණිතය, පියවරෙන් පියවර උදාහරණ සහ සූත්‍ර පොත (Formula Vault) සමඟ ගණිතය ප්‍රායෝගිකව ඉගෙන ගන්න.
+        </p>
+      </div>
+    </section>
+
+    <!-- Visual Tool 1: Interactive Linear Graph Plotter -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-left">
+          <span class="section-kicker" data-si="සජීවී ගණිත උපකරණ" data-en="Visual Math Lab 01">සජීවී ගණිත උපකරණ</span>
+          <h2 class="section-title" data-si="1. ප්‍රස්ථාර — අනුක්‍රමණය (m) සහ අන්තඃඛණ්ඩය (c) සජීවීව" data-en="1. Live Straight-Line Graph Explorer (y = mx + c)">1. ප්‍රස්ථාර — අනුක්‍රමණය (m) සහ අන්තඃඛණ්ඩය (c) සජීවීව</h2>
+        </div>
+
+        <div class="lab-panel">
+          <div class="card">
+            <h3 style="margin: 0 0 12px;">අගයන් වෙනස් කර ප්‍රස්ථාරය නිරීක්ෂණය කරන්න:</h3>
+            <div class="math-display mb-3" id="eqDisplay">y = 1.0x + 2.0</div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>අනුක්‍රමණය / Gradient (m):</span>
+                <span id="valM" class="mono">1.0</span>
+              </div>
+              <input type="range" id="sliderM" class="slider-input" min="-4" max="4" step="0.5" value="1" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>අන්තඃඛණ්ඩය / y-Intercept (c):</span>
+                <span id="valC" class="mono">2.0</span>
+              </div>
+              <input type="range" id="sliderC" class="slider-input" min="-6" max="6" step="0.5" value="2" />
+            </div>
+
+            <div id="xIntDisplay" class="solution-callout" style="font-size: 0.9rem; font-weight: 700;"></div>
+            <p class="text-muted mt-2" style="font-size: 0.88rem;">
+              <strong>Tip:</strong> m ධන (+) නම් රේඛාව ඉහළට නගී. m සෘණ (−) නම් පහළට බසී. c මගින් රේඛාව y-අක්ෂය කපන ස්ථානය (රතු තිත) තීරණය වේ.
+            </p>
+          </div>
+
+          <div class="canvas-stage">
+            <canvas id="graphCanvas" width="560" height="400"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Tool 2: Geometry Angle & Compass Construction Explorer -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header-left">
+          <span class="section-kicker" data-si="ජ්‍යාමිතික නිර්මාණ" data-en="Visual Math Lab 02">ජ්‍යාමිතික නිර්මාණ</span>
+          <h2 class="section-title" data-si="2. කෝණ හා කවකටු නිර්මාණ (45°, 60°, 75°, 90°)" data-en="2. Interactive Angle &amp; Compass Explorer">2. කෝණ හා කවකටු නිර්මාණ (45°, 60°, 75°, 90°)</h2>
+        </div>
+
+        <div class="lab-panel">
+          <div class="canvas-stage">
+            <canvas id="angleCanvas" width="560" height="360"></canvas>
+          </div>
+
+          <div class="card">
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>කෝණයේ අගය (Angle θ):</span>
+                <span id="angleDegVal" class="mono" style="font-size: 1.15rem; color: var(--navy-900);">60°</span>
+              </div>
+              <input type="range" id="angleSlider" class="slider-input" min="0" max="360" step="5" value="60" />
+            </div>
+
+            <div style="margin-bottom: 16px;">
+              <div style="font-weight: 700; font-size: 0.88rem; margin-bottom: 8px;">විභාග ප්‍රධාන කෝණ (Quick Presets):</div>
+              <div class="pill-bar" style="margin-bottom: 0;">
+                <button type="button" class="pill-btn" data-angle-preset="30">30°</button>
+                <button type="button" class="pill-btn" data-angle-preset="45">45°</button>
+                <button type="button" class="pill-btn" data-angle-preset="60">60°</button>
+                <button type="button" class="pill-btn" data-angle-preset="75">75°</button>
+                <button type="button" class="pill-btn" data-angle-preset="90">90°</button>
+                <button type="button" class="pill-btn" data-angle-preset="120">120°</button>
+                <button type="button" class="pill-btn" data-angle-preset="180">180°</button>
+              </div>
+            </div>
+
+            <div id="angleInfoBox" class="solution-callout" style="font-size: 0.92rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Tool 3: Commercial Maths Interest Explorer -->
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px;">
+            <div>
+              <span class="badge badge-gold mb-1">Grade 10–11 • වාණිජ ගණිතය</span>
+              <h2 style="margin: 0; font-size: 1.45rem;">3. සුළු පොලී සහ වැල් පොලී සංසන්දන උපකරණය (Interest Explorer)</h2>
+            </div>
+          </div>
+          <div class="grid-3" style="margin-bottom: 16px;">
+            <div>
+              <label class="form-label" for="calcPrincipal">මුල් මුදල / Principal (Rs.)</label>
+              <input type="number" id="calcPrincipal" class="form-control mono" value="50000" min="0" step="1000" />
+            </div>
+            <div>
+              <label class="form-label" for="calcRate">වාර්ෂික පොලී අනුපාතය / Rate (%)</label>
+              <input type="number" id="calcRate" class="form-control mono" value="12" min="0" max="100" step="0.5" />
+            </div>
+            <div>
+              <label class="form-label" for="calcYears">වසර ගණන / Years (T)</label>
+              <input type="number" id="calcYears" class="form-control mono" value="3" min="0" max="30" step="1" />
+            </div>
+          </div>
+          <div id="calcResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step-by-Step Worked Lesson Notes Across Tracks -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header-left">
+          <span class="section-kicker" data-si="පාඩම් හා විසඳුම්" data-en="Concept Notes &amp; Examples">පාඩම් හා විසඳුම්</span>
+          <h2 class="section-title" data-si="විෂය නිර්දේශ අනුව පියවරෙන් පියවර උදාහරණ" data-en="Step-by-Step Worked Lessons by Curriculum Track">විෂය නිර්දේශ අනුව පියවරෙන් පියවර උදාහරණ</h2>
+        </div>
+
+        <div class="pill-bar">
+          <button type="button" class="pill-btn active" data-lesson-filter="all">All Lessons</button>
+          <button type="button" class="pill-btn" data-lesson-filter="sinhala-local">සිංහල මාධ්‍ය</button>
+          <button type="button" class="pill-btn" data-lesson-filter="english-local">English Medium</button>
+          <button type="button" class="pill-btn" data-lesson-filter="cambridge">Cambridge</button>
+          <button type="button" class="pill-btn" data-lesson-filter="edexcel">Edexcel / London</button>
+        </div>
+
+        <div id="lessonsGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- Searchable Formula Vault -->
+    <section class="section">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 24px;">
+          <div>
+            <span class="section-kicker" data-si="සූත්‍ර පොත" data-en="Reference Sheet">සූත්‍ර පොත</span>
+            <h2 class="section-title" style="margin-bottom: 0;" data-si="ගණිත සූත්‍ර හා ප්‍රමේය එකතුව (Formula Vault)" data-en="Essential Mathematics Formula Vault">ගණිත සූත්‍ර හා ප්‍රමේය එකතුව (Formula Vault)</h2>
+          </div>
+          <div style="min-width: 280px;">
+            <label for="formulaSearch" class="sr-only">Search formulas</label>
+            <input type="search" id="formulaSearch" class="form-control" placeholder="Search formula (e.g. Pythagoras, Circle, Quadratic)..." />
+          </div>
+        </div>
+
+        <div id="formulaGrid" class="grid-2"></div>
+
+        <div class="mt-4" style="text-align: center;">
+          <a href="activities.html" class="btn btn-gold btn-lg" data-si="දැන් ඔබේ දැනුම ප්‍රශ්න පත්‍රයකින් පරීක්ෂා කරන්න →" data-en="Test Your Knowledge in the Activities Arena →">දැන් ඔබේ දැනුම ප්‍රශ්න පත්‍රයකින් පරීක්ෂා කරන්න →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo mb-2">
+            <div class="brand-mark">A+</div>
+            <div class="brand-text">
+              <span class="brand-title">A PLUS MATHS CLASS</span>
+              <span class="brand-sub">BETTER MATHS • BRIGHTER FUTURE</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; margin: 12px 0;" data-i18n="footer.tagline">
+            විශිෂ්ට ප්‍රතිඵල සහිත ගණිත පන්තිය — කුමාර බාලසූරිය සර් (B.Com Account Special - ජයවර්ධනපුර විශ්වවිද්‍යාලය, Dip.com, AAT, LICA).
+          </p>
+          <p style="font-size: 0.85rem; color: var(--gold-400); font-weight: 700; margin: 0;">
+            Hotline / WhatsApp: <a href="tel:+94770415888">0770 415 888</a>
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title" data-si="පිටු සහ සම්පත්" data-en="Quick Links">පිටු සහ සම්පත්</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">මුල් පිටුව</a></li>
+            <li><a href="about.html" data-i18n="nav.about">ගුරුවරයා ගැන</a></li>
+            <li><a href="syllabus.html" data-i18n="nav.syllabus">විෂය නිර්දේශ</a></li>
+            <li><a href="learn.html" data-i18n="nav.learn">ඉගෙනුම් මධ්‍යස්ථානය</a></li>
+            <li><a href="activities.html" data-i18n="nav.activities">ක්‍රියාකාරකම් හා ප්‍රශ්න</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title" data-si="විෂය නිර්දේශ" data-en="Syllabi Streams">විෂය නිර්දේශ</h4>
+          <ul class="footer-links">
+            <li><a href="syllabus.html?track=sinhala-local">Local — Sinhala Medium</a></li>
+            <li><a href="syllabus.html?track=english-local">Local — English Medium</a></li>
+            <li><a href="syllabus.html?track=cambridge">Cambridge Checkpoint &amp; IGCSE</a></li>
+            <li><a href="syllabus.html?track=edexcel">Edexcel / London IGCSE</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title" data-si="පන්ති පැවැත්වෙන ස්ථාන" data-en="Centers &amp; Social">පන්ති පැවැත්වෙන ස්ථාන</h4>
+          <ul class="footer-links">
+            <li>Rotary — Nugegoda (රොටරි නුගේගොඩ)</li>
+            <li>A Plus — Thalawathugoda (තලවතුගොඩ)</li>
+            <li>Bandaragama (බණ්ඩාරගම)</li>
+            <li><a href="https://youtube.com/@aplusmaths9176" target="_blank" rel="noopener noreferrer" style="color: var(--gold-400);">YouTube: @aplusmaths9176 ↗</a></li>
+            <li><a href="https://wa.me/94770415888" target="_blank" rel="noopener noreferrer" style="color: #4ade80;">WhatsApp 0770 415 888 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 A Plus Maths Class — Kumara Balasooriya. All rights reserved.</span>
+        <span>Learn Smart, Score Higher! • Maths Made Easy</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/94770415888?text=Hello%20Kumara%20Sir%2C%20I%20would%20like%20details%20about%20A%20Plus%20Maths%20Class." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp 0770415888">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.12 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.52.25.61.85 2.08.93 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.36 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.17 1.41"/></svg>
+    <span data-i18n="wa.float">WhatsApp: 0770 415 888</span>
+  </a>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data-curriculum.js"></script>
+  <script src="js/learn-tools.js"></script>
+</body>
+</html>

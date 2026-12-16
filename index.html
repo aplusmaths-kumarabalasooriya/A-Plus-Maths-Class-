@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A PLUS MATHS CLASS | Kumara Balasooriya — විශිෂ්ට ප්‍රතිඵල සහිත ගණිත පන්තිය</title>
+  <meta name="description" content="A Plus Maths Class by Kumara Balasooriya (B.Com Account Special - USJP, Dip.com, AAT, LICA). Sinhala & English Medium, Local, Cambridge & Edexcel/London Mathematics classes (Physical & Online) plus free interactive learning & math quizzes for all grades." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <div class="container top-announcement-inner">
+      <div class="top-announcement-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="ann.text">2027 වසරේ 6 වසර නව මොඩියුල ගණිත පන්තිය සහ 6–11 ශ්‍රේණි සඳහා නවක සිසුන් දැන් බඳවා ගැනේ!</span>
+      </div>
+      <div class="top-announcement-links">
+        <a href="tel:+94770415888">Call: 0770 415 888</a>
+        <a href="https://youtube.com/@aplusmaths9176" target="_blank" rel="noopener noreferrer">YouTube @aplusmaths9176</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="A Plus Maths Class Home">
+        <div class="brand-mark">A+</div>
+        <div class="brand-text">
+          <span class="brand-title">A PLUS MATHS CLASS</span>
+          <span class="brand-sub">KUMARA BALASOORIYA</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">මුල් පිටුව</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">ගුරුවරයා</a>
+        <a href="syllabus.html" class="nav-link" data-i18n="nav.syllabus">විෂය නිර්දේශ</a>
+        <a href="learn.html" class="nav-link" data-i18n="nav.learn">ඉගෙනුම</a>
+        <a href="activities.html" class="nav-link" data-i18n="nav.activities">ක්‍රියාකාරකම්</a>
+        <a href="media.html" class="nav-link" data-i18n="nav.media">පෝස්ටර්/වීඩියෝ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="si">සිං</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="contact.html" class="btn btn-gold btn-sm header-cta-desktop" data-i18n="cta.join">පන්තියට බැඳෙන්න</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">මුල් පිටුව</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">ගුරුවරයා ගැන</a>
+        <a href="syllabus.html" class="nav-link" data-i18n="nav.syllabus">විෂය නිර්දේශ</a>
+        <a href="learn.html" class="nav-link" data-i18n="nav.learn">ඉගෙනුම් මධ්‍යස්ථානය</a>
+        <a href="activities.html" class="nav-link" data-i18n="nav.activities">ක්‍රියාකාරකම් හා ප්‍රශ්න</a>
+        <a href="media.html" class="nav-link" data-i18n="nav.media">පෝස්ටර් හා වීඩියෝ</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">සම්බන්ධ වන්න</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="blueprint-bg hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">
+            <span>★</span>
+            <span data-i18n="hero.kicker">විශිෂ්ට ප්‍රතිඵල සහිත ගණිත පන්තිය • Physical &amp; Online Classes</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.title1">A සිහිනය සැබෑ කරන</span><br />
+            <span class="text-gold" data-i18n="hero.title2">ගණිත ගුරුවරයා</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.desc">
+            සිංහල හා ඉංග්‍රීසි මාධ්‍යයෙන් (Local, Cambridge, Edexcel &amp; London Syllabus) 1 සිට 13 ශ්‍රේණි දක්වා සියලුම සිසුන්ට ගණිතය සරලව, නිවැරදිව සහ විභාග අරමුණින් ඉගෙන ගන්න.
+          </p>
+
+          <div class="hero-sir-card">
+            <p class="hero-sir-name">Kumara Balasooriya <span style="color: var(--gold-400); font-weight: 700;">(කුමාර බාලසූරිය සර්)</span></p>
+            <p class="hero-sir-creds">B.Com (Account Special) – University of Sri Jayewardenepura • Dip.com • AAT • LICA</p>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="activities.html" class="btn btn-gold btn-lg" data-i18n="cta.practice">නොමිලේ ප්‍රශ්න කරන්න</a>
+            <a href="syllabus.html" class="btn btn-outline-light btn-lg" data-si="ශ්‍රේණි හා විෂය නිර්දේශ බලන්න" data-en="Explore Grades & Syllabi">ශ්‍රේණි හා විෂය නිර්දේශ බලන්න</a>
+            <a href="contact.html" class="btn btn-red btn-lg" data-si="2027 / 6–11 බඳවා ගැනීම්" data-en="Join 2027 / Grades 6–11">2027 / 6–11 බඳවා ගැනීම්</a>
+          </div>
+
+          <div class="hero-stats-grid">
+            <div class="hero-stat-box">
+              <div class="hero-stat-val">100%</div>
+              <div class="hero-stat-lbl" data-i18n="stat.pass">වසර 20+ අඛණ්ඩ සමත් ප්‍රතිශතය</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="hero-stat-val">95%+</div>
+              <div class="hero-stat-lbl" data-i18n="stat.apass">A සාමාර්ථ ප්‍රතිශතය</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="hero-stat-val">25+ Yrs</div>
+              <div class="hero-stat-lbl" data-i18n="stat.exp">වසරක ජාතික මට්ටමේ පළපුරුද්ද</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="hero-portrait-wrap">
+            <img src="assets/images/kumara-balasooriya-sir.jpg" alt="Kumara Balasooriya Sir - A Plus Maths Class" />
+            <div class="hero-floating-pill">
+              <div>
+                <div style="font-size: 0.78rem; color: var(--gold-400); font-weight: 800;">LEARN SMART • SCORE HIGHER!</div>
+                <div style="font-size: 0.96rem; font-weight: 800; color: #ffffff;" data-si="රොටරි නුගේගොඩ • A Plus තලවතුගොඩ • බණ්ඩාරගම" data-en="Rotary Nugegoda • Thalawathugoda • Bandaragama">රොටරි නුගේගොඩ • A Plus තලවතුගොඩ • බණ්ඩාරගම</div>
+              </div>
+              <a href="tel:+94770415888" class="btn btn-gold btn-sm">0770 415 888</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Teaching Pillars (From Official Poster) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-si="අපගේ විශේෂත්වය" data-en="Why Choose A Plus Maths">අපගේ විශේෂත්වය</span>
+          <h2 class="section-title" data-si="විශිෂ්ට ප්‍රතිඵල ගෙනෙන සිව් වැදෑරුම් ඉගැන්වීම" data-en="4 Pillars Behind 100% Pass &amp; 95%+ A Results">විශිෂ්ට ප්‍රතිඵල ගෙනෙන සිව් වැදෑරුම් ඉගැන්වීම</h2>
+          <p class="section-desc" data-si="ඔබේ දරුවා කුමන මට්ටමක සිටියත්, ගණිතයට ඇති බිය නැතිකර A සාමාර්ථයක් කරා රැගෙන යන ක්‍රමවත් වැඩපිළිවෙළ." data-en="No matter what level a student starts from, our proven step-by-step system removes maths anxiety and guides them toward an A grade.">
+            ඔබේ දරුවා කුමන මට්ටමක සිටියත්, ගණිතයට ඇති බිය නැතිකර A සාමාර්ථයක් කරා රැගෙන යන ක්‍රමවත් වැඩපිළිවෙළ.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="pillar-card">
+            <div class="pillar-icon">25+</div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;" data-si="අත්දැකීම් සපිරි ගණිත ගුරුවරයෙක්" data-en="Experienced National Educator">අත්දැකීම් සපිරි ගණිත ගුරුවරයෙක්</h3>
+            <p class="text-muted" style="margin: 0; font-size: 0.92rem;" data-si="වසර 25 ක ජාතික තලයේ පළපුරුද්ද, පාසල් ආචාර්යවරයෙකු හා විභාග පරීක්ෂකවරයෙකු ලෙස අත්දැකීම්." data-en="25+ years national teaching experience as a school educator, official exam evaluator, and seminar lecturer.">
+              වසර 25 ක ජාතික තලයේ පළපුරුද්ද, පාසල් ආචාර්යවරයෙකු හා විභාග පරීක්ෂකවරයෙකු ලෙස අත්දැකීම්.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">A+</div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;" data-si="සරලව විභාග අරමුණින් ඉගැන්වීම" data-en="Simple, Exam-Oriented Teaching">සරලව විභාග අරමුණින් ඉගැන්වීම</h3>
+            <p class="text-muted" style="margin: 0; font-size: 0.92rem;" data-si="සංකීර්ණ ගණිත සංකල්ප සෑම දරුවෙකුටම තේරෙන සරල කෙටි ක්‍රම ඔස්සේ ක්‍රමානුකූලව ඉගැන්වීම." data-en="Complex mathematical concepts simplified into clear, logical steps and exam-winning shortcuts.">
+              සංකීර්ණ ගණිත සංකල්ප සෑම දරුවෙකුටම තේරෙන සරල කෙටි ක්‍රම ඔස්සේ ක්‍රමානුකූලව ඉගැන්වීම.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">✎</div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;" data-si="නිර්දේශිත පාඩම් හා ප්‍රශ්න පත්‍ර" data-en="Full Syllabus &amp; Past Paper Discussions">නිර්දේශිත පාඩම් හා ප්‍රශ්න පත්‍ර</h3>
+            <p class="text-muted" style="margin: 0; font-size: 0.92rem;" data-si="නව මොඩියුල, Local, Cambridge හා Edexcel විෂය නිර්දේශ සම්පූර්ණ ආවරණය සහ ආදර්ශ ප්‍රශ්න පත්‍ර." data-en="Complete syllabus mastery with past paper discussions, model exams, and marking-scheme training.">
+              නව මොඩියුල, Local, Cambridge හා Edexcel විෂය නිර්දේශ සම්පූර්ණ ආවරණය සහ ආදර්ශ ප්‍රශ්න පත්‍ර.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">★</div>
+            <h3 style="margin: 0 0 8px; font-size: 1.08rem;" data-si="තනි සිසුන්ට විශේෂ සැලකිල්ල" data-en="Individual Attention to Every Child">තනි සිසුන්ට විශේෂ සැලකිල්ල</h3>
+            <p class="text-muted" style="margin: 0; font-size: 0.92rem;" data-si="කුඩා කණ්ඩායම් පන්ති (Group Class) තුළ සෑම සිසුවෙකුගේම දුර්වලතා හඳුනාගෙන වෙන වෙනම මගපෙන්වීම." data-en="Small group classes ensure every student's individual gaps are spotted early and corrected personally.">
+              කුඩා කණ්ඩායම් පන්ති (Group Class) තුළ සෑම සිසුවෙකුගේම දුර්වලතා හඳුනාගෙන වෙන වෙනම මගපෙන්වීම.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separate Organized Syllabus & Medium Tracks -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-si="මාධ්‍ය හා විෂය නිර්දේශ 4 ක්" data-en="4 Organized Curriculum Streams">මාධ්‍ය හා විෂය නිර්දේශ 4 ක්</span>
+          <h2 class="section-title" data-si="සිංහල, ඉංග්‍රීසි, Cambridge හා Edexcel වෙන වෙනම පිළිවෙළට" data-en="Dedicated Learning Tracks for Every Medium &amp; Syllabus">සිංහල, ඉංග්‍රීසි, Cambridge හා Edexcel වෙන වෙනම පිළිවෙළට</h2>
+          <p class="section-desc" data-si="සෑම ශ්‍රේණියකම සිසුන්ට තම විෂය නිර්දේශයට අදාළ පාඩම්, විෂය කරුණු සහ ප්‍රශ්න පත්‍ර ක්‍රියාකාරකම් පහසුවෙන් තෝරාගත හැක." data-en="Select your exact syllabus stream to explore grade-by-grade lessons, visual maths tools, and interactive practice quizzes.">
+            සෑම ශ්‍රේණියකම සිසුන්ට තම විෂය නිර්දේශයට අදාළ පාඩම්, විෂය කරුණු සහ ප්‍රශ්න පත්‍ර ක්‍රියාකාරකම් පහසුවෙන් තෝරාගත හැක.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Track 1: Local Sinhala Medium -->
+          <article class="track-card track-sinhala">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <span class="badge badge-gold">Local Syllabus • සිංහල මාධ්‍ය</span>
+                <span class="badge badge-red">2027 Grade 6 New Module</span>
+              </div>
+              <h3 style="margin: 14px 0 8px; font-size: 1.3rem;">සිංහල මාධ්‍ය ගණිතය (1–13 ශ්‍රේණි)</h3>
+              <p class="text-muted" style="margin: 0; font-size: 0.94rem;">
+                ශ්‍රී ලංකා ජාතික අධ්‍යාපන ආයතන (NIE) විෂය නිර්දේශයට අනුකූලව 6–11 ප්‍රධාන පන්ති, 1–5 මූලික පදනම සහ A/L Combined Maths ප්‍රවේශය.
+              </p>
+              <ul class="track-list">
+                <li>6–11 ශ්‍රේණි වාර 3 සම්පූර්ණ පාඩම් සටහන් හා කෙටි ක්‍රම</li>
+                <li>2027 වසරේ 6 වසර නව මොඩියුල (New Module) පන්ති සූදානම</li>
+                <li>O/L ප්‍රශ්න පත්‍ර I &amp; II කාල කළමනාකරණය හා ලකුණු රටාව</li>
+              </ul>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="syllabus.html?track=sinhala-local" class="btn btn-navy btn-sm" data-si="විෂය නිර්දේශය බලන්න" data-en="View Sinhala Syllabus">විෂය නිර්දේශය බලන්න</a>
+              <a href="activities.html?track=sinhala-local" class="btn btn-gold btn-sm" data-si="සිංහල ප්‍රශ්න කරන්න →" data-en="Practice Sinhala Quiz →">සිංහල ප්‍රශ්න කරන්න →</a>
+            </div>
+          </article>
+
+          <!-- Track 2: Local English Medium -->
+          <article class="track-card track-english">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <span class="badge badge-blue">Local Syllabus • English Medium</span>
+                <span class="badge badge-navy">Grades 1–13 (Focus 6–11)</span>
+              </div>
+              <h3 style="margin: 14px 0 8px; font-size: 1.3rem;">English Medium National Curriculum</h3>
+              <p class="text-muted" style="margin: 0; font-size: 0.94rem;">
+                Tailored for Sri Lankan English-medium school students following the NIE Local Syllabus, building strong mathematical terminology and O/L mastery.
+              </p>
+              <ul class="track-list">
+                <li>Complete English terminology aligned with local textbooks &amp; term tests</li>
+                <li>Step-by-step algebra, geometry theorems, trigonometry &amp; graphs</li>
+                <li>Grade 1–5 Foundation through Grade 11 GCE O/L &amp; A/L Bridge</li>
+              </ul>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="syllabus.html?track=english-local" class="btn btn-navy btn-sm">View English Syllabus</a>
+              <a href="activities.html?track=english-local" class="btn btn-gold btn-sm">Practice English Quiz →</a>
+            </div>
+          </article>
+
+          <!-- Track 3: Cambridge -->
+          <article class="track-card track-cambridge">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <span class="badge badge-emerald">Cambridge Assessment International</span>
+                <span class="badge badge-navy">Checkpoint &amp; IGCSE (0580)</span>
+              </div>
+              <h3 style="margin: 14px 0 8px; font-size: 1.3rem;">Cambridge Mathematics (Lower Sec &amp; IGCSE)</h3>
+              <p class="text-muted" style="margin: 0; font-size: 0.94rem;">
+                Structured preparation for Cambridge Primary, Lower Secondary Checkpoint (Grades 6–8), and Cambridge IGCSE Core &amp; Extended Mathematics (0580).
+              </p>
+              <ul class="track-list">
+                <li>Cambridge Checkpoint conceptual problem-solving &amp; progression tests</li>
+                <li>IGCSE Extended topics: Functions, Vectors, Matrices, Transformations</li>
+                <li>Non-calculator &amp; calculator paper fluency training</li>
+              </ul>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="syllabus.html?track=cambridge" class="btn btn-navy btn-sm">View Cambridge Track</a>
+              <a href="activities.html?track=cambridge" class="btn btn-gold btn-sm">Practice Cambridge Quiz →</a>
+            </div>
+          </article>
+
+          <!-- Track 4: Edexcel / London -->
+          <article class="track-card track-edexcel">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <span class="badge" style="background: var(--purple-100); color: var(--purple-600);">Pearson Edexcel • London Syllabus</span>
+                <span class="badge badge-navy">Int. GCSE (4MA1) &amp; IAL Bridge</span>
+              </div>
+              <h3 style="margin: 14px 0 8px; font-size: 1.3rem;">Edexcel / London Mathematics</h3>
+              <p class="text-muted" style="margin: 0; font-size: 0.94rem;">
+                Comprehensive guidance for Pearson Edexcel iLowerSecondary and International GCSE Mathematics A (Higher &amp; Foundation), targeting Grade 9 / A* results.
+              </p>
+              <ul class="track-list">
+                <li>Edexcel Higher Tier (4MA1H): Calculus intro, Surds, Bounds &amp; Set Theory</li>
+                <li>London past-paper style analytical proof &amp; multi-step problems</li>
+                <li>Smooth transition toward London IAL Pure Mathematics &amp; Mechanics</li>
+              </ul>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="syllabus.html?track=edexcel" class="btn btn-navy btn-sm">View Edexcel Track</a>
+              <a href="activities.html?track=edexcel" class="btn btn-gold btn-sm">Practice Edexcel Quiz →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Daily Math Warmup + Feature Tools Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="lab-panel">
+          <div>
+            <span class="section-kicker" data-si="දිනපතා ගණිත පුහුණුව" data-en="Interactive Student Platform">දිනපතා ගණිත පුහුණුව</span>
+            <h2 class="section-title" data-si="වෙබ් අඩවියෙන්ම ඉගෙන ගන්න — ක්‍රියාකාරකම් කරන්න!" data-en="Study Visual Tools &amp; Practice Activities Online">වෙබ් අඩවියෙන්ම ඉගෙන ගන්න — ක්‍රියාකාරකම් කරන්න!</h2>
+            <p class="text-muted mb-3" data-si="ශ්‍රී ලංකාවේ සියලුම ශ්‍රේණිවල (1–13 ශ්‍රේණි) දරුවන්ට ගණිත සංකල්ප දෘශ්‍යමය වශයෙන් අත්හදා බැලීමටත්, ක්ෂණික පිළිතුරු සහිත ප්‍රශ්න පත්‍ර කිරීමටත් මෙම වෙබ් අඩවිය සකසා ඇත." data-en="Built for students across all Sri Lankan grades (1–13) with interactive visual graph plotters, compass angle simulators, formula vaults, timed quizzes, and speed maths challenges.">
+              ශ්‍රී ලංකාවේ සියලුම ශ්‍රේණිවල (1–13 ශ්‍රේණි) දරුවන්ට ගණිත සංකල්ප දෘශ්‍යමය වශයෙන් අත්හදා බැලීමටත්, ක්ෂණික පිළිතුරු සහිත ප්‍රශ්න පත්‍ර කිරීමටත් මෙම වෙබ් අඩවිය සකසා ඇත.
+            </p>
+            <div class="grid-2" style="gap: 14px; margin-bottom: 22px;">
+              <a href="learn.html" class="card card-hover" style="padding: 16px;">
+                <div style="font-weight: 800; color: var(--navy-900);" data-si="📐 ප්‍රස්ථාර හා ජ්‍යාමිතික උපකරණ" data-en="📐 Live Graph &amp; Angle Simulators">📐 ප්‍රස්ථාර හා ජ්‍යාමිතික උපකරණ</div>
+                <p class="text-muted" style="font-size: 0.85rem; margin: 4px 0 0;" data-si="y = mx + c සහ කෝණ සජීවීව ඉගෙන ගන්න" data-en="Explore y = mx + c &amp; constructions live">y = mx + c සහ කෝණ සජීවීව ඉගෙන ගන්න</p>
+              </a>
+              <a href="activities.html" class="card card-hover" style="padding: 16px;">
+                <div style="font-weight: 800; color: var(--navy-900);" data-si="⚡ 60s Speed Maths &amp; Quizzes" data-en="⚡ 60s Speed Maths &amp; Quizzes">⚡ 60s Speed Maths &amp; Quizzes</div>
+                <p class="text-muted" style="font-size: 0.85rem; margin: 4px 0 0;" data-si="සියලු ශ්‍රේණි සඳහා ක්ෂණික විසඳුම් සහිතව" data-en="Instant step-by-step solutions for all grades">සියලු ශ්‍රේණි සඳහා ක්ෂණික විසඳුම් සහිතව</p>
+              </a>
+            </div>
+            <a href="activities.html" class="btn btn-navy" data-si="සම්පූර්ණ ක්‍රියාකාරකම් අංශයට පිවිසෙන්න →" data-en="Open Full Activities Arena →">සම්පූර්ණ ක්‍රියාකාරකම් අංශයට පිවිසෙන්න →</a>
+          </div>
+
+          <!-- Mini Interactive Daily Warmup Card -->
+          <div class="quiz-box" style="padding: 24px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <span class="badge badge-gold-solid">Quick Math Warmup</span>
+              <button type="button" id="homeWarmupNewBtn" class="btn btn-outline-dark btn-sm" data-si="නව ගැටලුවක් ↻" data-en="New Problem ↻">නව ගැටලුවක් ↻</button>
+            </div>
+            <p id="homeWarmupMeta" style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin: 0 0 8px;">Grade 6–11 • Quick Arithmetic &amp; Algebra</p>
+            <h3 id="homeWarmupQuestion" style="margin: 0 0 16px; font-size: 1.25rem; color: var(--navy-900);">Loading challenge...</h3>
+            <div id="homeWarmupOptions"></div>
+            <div id="homeWarmupFeedback" class="solution-callout" style="display: none;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2027 Grade 6 Intake Banner & Promo Video -->
+    <section class="blueprint-bg section">
+      <div class="container">
+        <div class="lab-panel" style="align-items: center;">
+          <div>
+            <span class="badge badge-gold-solid mb-2">2027 NEW MODULE INTAKE • 6 වසර ගණිතය</span>
+            <h2 class="section-title" style="color: #ffffff;">වීඩියෝ දැන්වීම හා පන්ති හඳුන්වාදීම</h2>
+            <p style="color: #cbd5e1; margin: 0 0 18px;">
+              ඔබේ දරුවා හැම විෂයකටම දක්ෂ වුවත් ගණිතයට දුර්වලද? 6 ශ්‍රේණියේ සිට 11 ශ්‍රේණිය දක්වා කුමන මට්ටමක සිටියත් 'A' සාමාර්ථයක් වෙත රැගෙන යන කුමාර බාලසූරිය සර්ගේ විශේෂ වැඩපිළිවෙළ නරඹන්න.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+              <a href="media.html" class="btn btn-gold" data-si="සියලු පෝස්ටර් හා YouTube පාඩම් බලන්න" data-en="View All Posters &amp; YouTube Lessons">සියලු පෝස්ටර් හා YouTube පාඩම් බලන්න</a>
+              <a href="https://youtube.com/@aplusmaths9176" target="_blank" rel="noopener noreferrer" class="btn btn-red">YouTube @aplusmaths9176 ↗</a>
+            </div>
+            <div class="promo-mini-card">
+              <img src="assets/images/poster-2027-grade-6.jpg" alt="2027 Grade 6 New Module Intake Poster" style="border-radius: 10px; width: 100%; height: auto;" />
+              <div>
+                <div style="color: var(--gold-400); font-weight: 800; font-size: 0.9rem;">2027 වසරේ 6 වසර ගණිතය</div>
+                <div style="font-size: 0.85rem; color: #e2e8f0; margin: 4px 0 8px;">නව මොඩියුල යටතේ A Plus තලවතුගොඩ, රොටරි නුගේගොඩ, බණ්ඩාරගම සහ Online පන්ති සඳහා බඳවා ගැනීම්.</div>
+                <a href="contact.html" style="color: var(--gold-400); font-weight: 700; font-size: 0.85rem;">ලියාපදිංචි වන්න →</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-frame">
+            <video controls preload="metadata" poster="assets/images/poster-grade-6-11.jpg">
+              <source src="assets/video/aplus-maths-promo.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video playback.
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physical Group Class Centers & Online Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-si="භෞතික හා ඔන්ලයින් පන්ති" data-en="Physical Centers &amp; Island-wide Zoom">භෞතික හා ඔන්ලයින් පන්ති</span>
+          <h2 class="section-title" data-si="භෞතික කුඩා කණ්ඩායම් පන්ති (Group Class) හා Zoom Online" data-en="Physical Group Class Centers &amp; Island-Wide Zoom Online">භෞතික කුඩා කණ්ඩායම් පන්ති (Group Class) හා Zoom Online</h2>
+          <p class="section-desc" data-si="කොළඹ ඇතුළු දිවයිනේ ප්‍රධාන නගර රැසක ඉගැන්වීම් සිදුකළ අත්දැකීම් සමඟින් ඔබට ළඟම ආයතනයෙන් හෝ නිවසේ සිටම Online මගින් සම්බන්ධ වන්න." data-en="Join small-group physical sessions at our 3 main centers or attend live Zoom interactive classes from anywhere in Sri Lanka or abroad.">
+            කොළඹ ඇතුළු දිවයිනේ ප්‍රධාන නගර රැසක ඉගැන්වීම් සිදුකළ අත්දැකීම් සමඟින් ඔබට ළඟම ආයතනයෙන් හෝ නිවසේ සිටම Online මගින් සම්බන්ධ වන්න.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card card-hover">
+            <span class="badge badge-gold mb-2">Physical Group Class</span>
+            <h3 style="margin: 0 0 6px;">රොටරි — නුගේගොඩ</h3>
+            <p class="text-muted" style="font-size: 0.9rem; margin: 0 0 14px;">Rotary Institute, Nugegoda • Local Sinhala &amp; English Medium Group Classes (Grades 6–11).</p>
+            <a href="contact.html?center=Rotary+Nugegoda" class="btn btn-outline-dark btn-sm">වේලාවන් විමසන්න →</a>
+          </article>
+
+          <article class="card card-hover">
+            <span class="badge badge-red mb-2">Main Group Class Center</span>
+            <h3 style="margin: 0 0 6px;">A Plus — තලවතුගොඩ</h3>
+            <p class="text-muted" style="font-size: 0.9rem; margin: 0 0 14px;">A Plus Thalawathugoda • Local, Cambridge &amp; Edexcel Group Classes + 2027 Grade 6 Intake.</p>
+            <a href="contact.html?center=A+Plus+Thalawathugoda" class="btn btn-outline-dark btn-sm">වේලාවන් විමසන්න →</a>
+          </article>
+
+          <article class="card card-hover">
+            <span class="badge badge-blue mb-2">Physical Group Class</span>
+            <h3 style="margin: 0 0 6px;">බණ්ඩාරගම</h3>
+            <p class="text-muted" style="font-size: 0.9rem; margin: 0 0 14px;">Bandaragama Center • Dedicated small group Mathematics classes with personal paper review.</p>
+            <a href="contact.html?center=Bandaragama" class="btn btn-outline-dark btn-sm">වේලාවන් විමසන්න →</a>
+          </article>
+
+          <article class="card card-hover" style="background: var(--navy-900); color: #ffffff; border-color: var(--gold-500);">
+            <span class="badge badge-gold-solid mb-2">ලංකාවටම Zoom Online</span>
+            <h3 style="margin: 0 0 6px; color: var(--gold-400);">Island-Wide Live Online</h3>
+            <p style="font-size: 0.9rem; color: #cbd5e1; margin: 0 0 14px;">Live Zoom sessions, digital board notes, PDF tutes &amp; recordings for all local &amp; international syllabi.</p>
+            <a href="contact.html?center=Zoom+Online" class="btn btn-gold btn-sm">Online සම්බන්ධ වන්න →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo mb-2">
+            <div class="brand-mark">A+</div>
+            <div class="brand-text">
+              <span class="brand-title">A PLUS MATHS CLASS</span>
+              <span class="brand-sub">BETTER MATHS • BRIGHTER FUTURE</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; margin: 12px 0;" data-i18n="footer.tagline">
+            විශිෂ්ට ප්‍රතිඵල සහිත ගණිත පන්තිය — කුමාර බාලසූරිය සර් (B.Com Account Special - ජයවර්ධනපුර විශ්වවිද්‍යාලය, Dip.com, AAT, LICA).
+          </p>
+          <p style="font-size: 0.85rem; color: var(--gold-400); font-weight: 700; margin: 0;">
+            Hotline / WhatsApp: <a href="tel:+94770415888">0770 415 888</a>
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-si="පිටු සහ සම්පත්" data-en="Quick Links">පිටු සහ සම්පත්</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav.home">මුල් පිටුව</a></li>
+            <li><a href="about.html" data-i18n="nav.about">ගුරුවරයා ගැන</a></li>
+            <li><a href="syllabus.html" data-i18n="nav.syllabus">විෂය නිර්දේශ</a></li>
+            <li><a href="learn.html" data-i18n="nav.learn">ඉගෙනුම් මධ්‍යස්ථානය</a></li>
+            <li><a href="activities.html" data-i18n="nav.activities">ක්‍රියාකාරකම් හා ප්‍රශ්න</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-si="විෂය නිර්දේශ" data-en="Syllabi Streams">විෂය නිර්දේශ</h4>
+          <ul class="footer-links">
+            <li><a href="syllabus.html?track=sinhala-local">Local — Sinhala Medium</a></li>
+            <li><a href="syllabus.html?track=english-local">Local — English Medium</a></li>
+            <li><a href="syllabus.html?track=cambridge">Cambridge Checkpoint &amp; IGCSE</a></li>
+            <li><a href="syllabus.html?track=edexcel">Edexcel / London IGCSE</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-si="පන්ති පැවැත්වෙන ස්ථාන" data-en="Centers &amp; Social">පන්ති පැවැත්වෙන ස්ථාන</h4>
+          <ul class="footer-links">
+            <li>Rotary — Nugegoda (රොටරි නුගේගොඩ)</li>
+            <li>A Plus — Thalawathugoda (තලවතුගොඩ)</li>
+            <li>Bandaragama (බණ්ඩාරගම)</li>
+            <li><a href="https://youtube.com/@aplusmaths9176" target="_blank" rel="noopener noreferrer" style="color: var(--gold-400);">YouTube: @aplusmaths9176 ↗</a></li>
+            <li><a href="https://wa.me/94770415888" target="_blank" rel="noopener noreferrer" style="color: #4ade80;">WhatsApp 0770 415 888 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 A Plus Maths Class — Kumara Balasooriya. All rights reserved.</span>
+        <span>Learn Smart, Score Higher! • Maths Made Easy</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/94770415888?text=Hello%20Kumara%20Sir%2C%20I%20would%20like%20details%20about%20A%20Plus%20Maths%20Class." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp 0770415888">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.37-5.16-4.57-.15-.2-1.23-1.64-1.23-3.12 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.52.25.61.85 2.08.93 2.23.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.15 1.36 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.17 1.41"/></svg>
+    <span data-i18n="wa.float">WhatsApp: 0770 415 888</span>
+  </a>
+
+  <script src="js/i18n.js"></script>
+  <script>
+    // Quick Home Page Math Warmup Widget
+    (function () {
+      const WARMUP_BANK = [
+        {
+          meta: 'සිංහල මාධ්‍ය • 8–11 ශ්‍රේණි (වීජ ගණිතය)',
+          q: '3x + 7 = 22 නම්, x හි අගය කීයද?',
+          opts: ['x = 3', 'x = 5', 'x = 7', 'x = 15'],
+          ans: 1,
+          exp: '3x = 22 - 7 = 15 → x = 15 ÷ 3 = 5.'
+        },
+        {
+          meta: 'English Medium / Cambridge • Geometry',
+          q: 'Two angles in a triangle are 48° and 67°. Find the third angle.',
+          opts: ['55°', '65°', '75°', '115°'],
+          ans: 1,
+          exp: 'Sum of interior angles in any triangle = 180°. Third angle = 180° − (48° + 67°) = 180° − 115° = 65°.'
+        },
+        {
+          meta: 'සිංහල මාධ්‍ය • 9–11 ශ්‍රේණි (සුළු පොලී)',
+          q: 'රු. 10,000 ක ණය මුදලකට වාර්ෂික 12% සුළු පොලී අනුපාතය යටතේ වසර 2 ක පොලිය කීයද?',
+          opts: ['රු. 1,200', 'රු. 2,000', 'රු. 2,400', 'රු. 12,400'],
+          ans: 2,
+          exp: 'සුළු පොලිය I = (P × R × T) / 100 = (10,000 × 12 × 2) / 100 = රු. 2,400.'
+        },
+        {
+          meta: 'Edexcel / O/L • Coordinate Geometry',
+          q: 'What is the gradient (m) and y-intercept (c) of the straight line y = 4x − 3?',
+          opts: ['m = -3, c = 4', 'm = 4, c = -3', 'm = 4, c = 3', 'm = 3, c = 4'],
+          ans: 1,
+          exp: 'Comparing with y = mx + c: gradient m = 4 and y-intercept c = −3.'
+        },
+        {
+          meta: 'Grade 6–7 • Fractions & Percentages',
+          q: 'Express 3/4 as a percentage.',
+          opts: ['25%', '50%', '75%', '80%'],
+          ans: 2,
+          exp: '(3 / 4) × 100% = 3 × 25% = 75%.'
+        }
+      ];
+
+      let idx = 0;
+      const metaEl = document.getElementById('homeWarmupMeta');
+      const qEl = document.getElementById('homeWarmupQuestion');
+      const optsEl = document.getElementById('homeWarmupOptions');
+      const fbEl = document.getElementById('homeWarmupFeedback');
+      const newBtn = document.getElementById('homeWarmupNewBtn');
+
+      function renderWarmup() {
+        const item = WARMUP_BANK[idx];
+        metaEl.textContent = item.meta;
+        qEl.textContent = item.q;
+        fbEl.style.display = 'none';
+        fbEl.innerHTML = '';
+        optsEl.innerHTML = '';
+
+        const letters = ['A', 'B', 'C', 'D'];
+        item.opts.forEach((optText, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'quiz-option';
+          btn.innerHTML = `<span class="quiz-option-letter">${letters[i]}</span><span>${optText}</span>`;
+          btn.addEventListener('click', () => {
+            const buttons = optsEl.querySelectorAll('.quiz-option');
+            buttons.forEach((b, bIdx) => {
+              b.disabled = true;
+              if (bIdx === item.ans) b.classList.add('correct');
+              else if (bIdx === i) b.classList.add('wrong');
+            });
+            fbEl.style.display = 'block';
+            const ok = i === item.ans;
+            fbEl.innerHTML = `<strong style="color:${ok ? 'var(--emerald-600)' : 'var(--red-600)'};">${ok ? '✓ නිවැරදියි! (Correct!)' : '✕ නැවත පරීක්ෂා කරන්න (Check Step):'}</strong><br>${item.exp}`;
+          });
+          optsEl.appendChild(btn);
+        });
+      }
+
+      if (newBtn) {
+        newBtn.addEventListener('click', () => {
+          idx = (idx + 1) % WARMUP_BANK.length;
+          renderWarmup();
+        });
+      }
+      renderWarmup();
+    })();
+  </script>
+</body>
+</html>
